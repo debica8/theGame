@@ -1,0 +1,123 @@
+body {
+    background-color: #ccccff;
+}
+
+.container {
+    color: #f2f5f7;
+    text-align: center;
+}
+
+.samoPadding {
+    padding: 20px;
+    padding-top: 30px;
+}
+
+.glasanjeGumb {
+    width: 100%;
+    margin-bottom: 2px;
+}
+
+.indexLabel {
+    padding: 10px;
+}
+
+h3 {
+    padding: 35px;
+    padding-top: 80px;
+}
+
+h2 {
+    padding: 20px;
+}
+
+#formDodavanjeIgraca {
+    padding: 9px;
+    border-radius: 5px;
+    background-color: #d3b8f2;
+}
+
+#formDodavanjeAdmina {
+    padding: 9px;
+    border-radius: 5px;
+    background-color: #abd1ff;
+}
+
+#nisuGlasali {
+    background-color: #f7d881;
+    width: 50%;
+    border-radius: 9px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    position: absolute;
+    top: 33%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    color: #f2f5f7;
+    text-align: center;
+    font-size: 10pt;
+}
+
+#ukloniDiv {
+    padding: 30px;
+    border-radius: 5px;
+    background-color: #f2b8b8;
+}
+
+#igrajDiv {
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #bbf2b8
+}
+
+#pitanjeRezultat {
+    padding: 10px;
+    font-style: italic;
+    color: black;
+}
+
+.custom-navbar {
+    height: 21px;
+    width: 100%;
+    text-align: center;
+    font-size: 9pt;
+    padding: 1.5px;
+    position: fixed;
+    line-height: 16px;
+}
+
+.dropdown-toggle-new {
+    padding: 0 5px;
+    font-size: 8pt;
+    height: 16px;
+    line-height: 16px;
+    position: fixed;
+    left: 3px;
+    top: 2px;
+    z-index: 2;
+}
+
+.dropdown-menu {
+    font-size: 9pt;
+    padding: 0;
+    width: 100vw;
+    left: 0;
+    right: 0;
+    position: fixed;
+    top: 25px;
+    z-index: 1;
+}
+
+.dropdown-item.disabled {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.nickname {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+input[type=radio]:checked+label{
+    border-width: 4px;
+}
